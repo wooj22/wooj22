@@ -16,29 +16,32 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 
 **Languages**
 ![C++](badges/cpp.svg)
-![HLSL](badges/hlsl.svg)
 ![C#](badges/csharp.svg)
 
-**Engines & Graphics**
+**Game Engines**
 ![Unreal Engine 5](badges/unreal-engine-5.svg)
 ![Unity](badges/unity.svg)
 ![Custom Engine](badges/custom-engine.svg)
+
+**Graphics**
 ![DirectX 11](badges/directx-11.svg)
-![Direct2D](badges/direct2d.svg)
+![HLSL](badges/hlsl.svg)
+![Win32 API](badges/win32-api.svg)
+![GDI+](badges/gdiplus.svg)
 
-**Libraries**
-![Assimp](badges/assimp.svg)
-![ImGui](badges/imgui.svg)
-![FMOD](badges/fmod.svg)
-![MediaPipe](badges/mediapipe.svg)
-
-**Tools & CI/CD**
+**Tools**
 ![Visual Studio](badges/visual-studio.svg)
 ![RenderDoc](badges/renderdoc.svg)
+
+**VCS & CI/CD**
 ![Git](badges/git.svg)
 ![SVN](badges/svn.svg)
 ![Jenkins](badges/jenkins.svg)
+
+**AI**
 ![Claude Code](badges/claude-code.svg)
+![MCP](badges/mcp.svg)
+![Custom Skills](badges/custom-skills.svg)
 
 ---
 
@@ -47,6 +50,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 > AI 분석 기여도는 git 기록을 AI로 분석해 정리했습니다. **상** 해당 영역을 주도 · 전담 / **중** 팀원과 분담 / **하** 일부 지원
 
 #### ⚔️ Re : Volition
+
+<img src="images/revolition.png" alt="Re : Volition" width="640">
+
 - **링크** : 비공개 팀 레포 · [▶ 시연 영상](https://www.youtube.com/watch?v=TQ-kmLGohmU)
 - **기간** : 2026.03 – 2026.11 (8개월)
 - **장르** : 3D 타임리프 소울라이크 액션 · 팀 프로젝트 (진행 중)
@@ -55,6 +61,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 플레이어 전투 · 연출 · 빌드 파이프라인을 주도하고, 인게임 UI 구조를 설계
 
 #### 🧸 Nightmare Teddy
+
+<img src="images/teddy.png" alt="Nightmare Teddy" width="640">
+
 - **링크** : [wooj22/AI_Unity_InnovationGameJam_2026](https://github.com/wooj22/AI_Unity_InnovationGameJam_2026) · [▶ 시연 영상](https://youtu.be/J255dxkrLfM)
 - **기간** : 2026.12.02 – 2026.12.04 (3일)
 - **장르** : 2.5D 쁘띠고어 건슈팅 핵앤슬래시 · AI 게임잼 팀 프로젝트 (개발 1 · 아트 1)
@@ -63,6 +72,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · AI 디렉팅으로 기획 · 개발 · 연출 · 사운드를 전담하고, 자동 플레이 봇으로 시연 영상까지 제작
 
 #### 🍚 제사상
+
+<img src="images/jesasang.gif" alt="제사상" width="640">
+
 - **링크** : [MoonSun-v/JesaSang](https://github.com/MoonSun-v/JesaSang) · [▶ 시연 영상](https://youtu.be/CbL5CmE7jpQ)
 - **기간** : 2026.01 – 2026.02 (1개월)
 - **장르** : 3D 잠입 스릴러 요리 퍼즐 · 팀 프로젝트
@@ -71,6 +83,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 팀 엔진의 렌더링 파트를 전담하며 그래픽스 기반을 책임지고, 주요 클라이언트 시스템 구현
 
 #### 🔆 DX11 3D Renderer
+
+<img src="images/dx11_renderer.png" alt="DX11 3D Renderer" width="640">
+
 - **링크** : [wooj22/DirectX3D11_Study](https://github.com/wooj22/DirectX3D11_Study)
 - **장르** : 3D 렌더링 파이프라인 · 개인 프로젝트
 - **기술** : C++ · DirectX 11 · HLSL · Assimp · ImGui · RenderDoc
@@ -78,6 +93,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 설계부터 구현까지 단독 진행
 
 #### 🌘 Eclipse
+
+<img src="images/eclipse.gif" alt="Eclipse" width="640">
+
 - **링크** : [wooj22/Eclipse](https://github.com/wooj22/Eclipse) · [▶ 시연 영상](https://www.youtube.com/watch?v=iwEdFb4ASW8)
 - **기간** : 2025.07 – 2025.08 (3주)
 - **장르** : 2D 사이드뷰 웨이브 디펜스 액션 플랫포머 · 팀 프로젝트
@@ -86,6 +104,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 사전 제작한 엔진을 팀 프로젝트에 적용하고, 개발 기간 동안 엔진 확장과 유지보수를 전담
 
 #### 🦾 Friend Engine
+
+<img src="images/friend_engine.gif" alt="Friend Engine" width="640">
+
 - **링크** : [wooj22/Friend_Engine](https://github.com/wooj22/Friend_Engine)
 - **장르** : 2D 게임 엔진 · 개인 프로젝트
 - **기술** : C++ · Direct2D · FMOD
@@ -93,6 +114,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 설계부터 구현까지 단독 진행
 
 #### 🎡 Midnight Carnival
+
+<img src="images/midnight.png" alt="Midnight Carnival" width="640">
+
 - **링크** : [wooj22/MidnightCarnival](https://github.com/wooj22/MidnightCarnival) · [▶ 시연 영상](https://youtu.be/-9xk0LWP-AY)
 - **기간** : 2024.08 – 2024.12 (4개월)
 - **장르** : LiDAR · 다면 프로젝션 XR 테마파크 체험 콘텐츠 · 산학 협력 (SIGGRAPH Asia 2024 전시)
@@ -101,6 +125,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 센서 입력부터 다면 송출까지 파이프라인을 맡아, 전시 현장 세팅과 운영까지 대응
 
 #### 🏋️ HT-Monster Hunter
+
+<img src="images/htmonster.png" alt="HT-Monster Hunter" width="640">
+
 - **링크** : [wooj22/HT-MonsterHunter](https://github.com/wooj22/HT-MonsterHunter) · [▶ 시연 영상](https://www.youtube.com/watch?v=ZjgQ0i_CR4k)
 - **기간** : 2024.03 – 2024.06 (4개월)
 - **장르** : 모션 인식 AR 홈트레이닝 게임 · 졸업 프로젝트 (KGDcon 2024 전시)
@@ -109,6 +136,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 중 · 포즈 인식 연동과 동작 판정 로직을 중심으로 게임 콘텐츠 구현
 
 #### 🪞 MirrorFall
+
+<img src="images/mirrorfall.png" alt="MirrorFall" width="640">
+
 - **링크** : [wooj22/MirrorFall](https://github.com/wooj22/MirrorFall) · [▶ 시연 영상](https://www.youtube.com/watch?v=IHRpCRU-bZ8)
 - **기간** : 2025.05 (2주)
 - **장르** : 2.5D 쿼터뷰 심리 호러 퍼즐 · 팀 프로젝트
@@ -117,6 +147,9 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 플레이어 · 튜토리얼 · 게임 흐름 등 핵심 플레이 루프를 주로 담당
 
 #### 👻 TRUTH TRAIL : exorcism of deception
+
+<img src="images/truthtrail.png" alt="TRUTH TRAIL" width="640">
+
 - **링크** : [TRUTH-TRAIL](https://github.com/TRUTH-TRAIL) · [Steam](https://store.steampowered.com/app/3001150/TRUTH_TRAIL__exorcism_of_deception/) · [▶ 시연 영상](https://www.youtube.com/watch?v=DveVU-eZcPw)
 - **기간** : 2023.05 – 2024.12 (1년 6개월)
 - **장르** : 공포 · 팀 프로젝트 (Steam 무료 출시)
