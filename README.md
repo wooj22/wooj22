@@ -47,21 +47,24 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 > AI 분석 기여도는 git 기록을 AI로 분석해 정리했습니다. **상** 해당 영역을 주도 · 전담 / **중** 팀원과 분담 / **하** 일부 지원
 
 #### ⚔️ Re : Volition
-- **링크** : 비공개 팀 레포
+- **링크** : 비공개 팀 레포 · [▶ 시연 영상](https://www.youtube.com/watch?v=TQ-kmLGohmU)
+- **기간** : 2026.03 – 2026.11 (8개월)
 - **장르** : 3D 타임리프 소울라이크 액션 · 팀 프로젝트 (진행 중)
 - **기술** : Unreal Engine 5 · C++ · CommonUI · Jenkins
 - **담당** : 전투 HFSM (공격 · 회피 · 패링 · 가드, 입력 예약 / 캔슬) · 레벨업 · 신성 흡수 증강 시스템 · CommonUI 인게임 UI · 캐릭터 연출 / VFX · 타임리프 PostProcess 셰이더 · Jenkins CI/CD
 - **AI 분석 기여도** : 상 · 플레이어 전투 · 연출 · 빌드 파이프라인을 주도하고, 인게임 UI 구조를 설계
 
 #### 🧸 Nightmare Teddy
-- **링크** : 비공개 팀 레포 · [시연 영상 (YouTube)](https://youtu.be/J255dxkrLfM)
-- **장르** : 아이소메트릭 픽셀 아트 건슈팅 · AI 게임잼 팀 프로젝트 (개발 1 · 아트 1, 3일)
+- **링크** : [wooj22/AI_Unity_InnovationGameJam_2026](https://github.com/wooj22/AI_Unity_InnovationGameJam_2026) · [▶ 시연 영상](https://youtu.be/J255dxkrLfM)
+- **기간** : 2026.12.02 – 2026.12.04 (3일)
+- **장르** : 아이소메트릭 픽셀 아트 건슈팅 · AI 게임잼 팀 프로젝트 (개발 1 · 아트 1)
 - **기술** : Unity 6 · C# · URP 2D · Claude Code · Codex · ElevenLabs · Notion MCP · Unity MCP
 - **담당** : AI 디렉터 (코드 · 리소스 직접 제작 없이 AI로 개발) · AI 에이전트 하네스 운영 · 무기 4종 건슈팅 · 증강 · 보스 시스템 · 8방향 스프라이트 애니메이션 · 연출 / 그래픽 개선 · 사운드 · 동일 시드 자동 전투 밸런싱
 - **AI 분석 기여도** : 상 · AI 디렉팅으로 기획 · 개발 · 연출 · 사운드를 전담하고, 자동 플레이 봇으로 시연 영상까지 제작
 
 #### 🍚 제사상
-- **링크** : [MoonSun-v/JesaSang](https://github.com/MoonSun-v/JesaSang)
+- **링크** : [MoonSun-v/JesaSang](https://github.com/MoonSun-v/JesaSang) · [▶ 시연 영상](https://youtu.be/CbL5CmE7jpQ)
+- **기간** : 2026.01 – 2026.02 (1개월)
 - **장르** : 3D 잠입 스릴러 요리 퍼즐 · 팀 프로젝트
 - **기술** : C++ · DirectX 11 · HLSL · 자체 엔진
 - **담당** : 렌더링 전담 (Deferred + Forward Hybrid, PBR · IBL, Light Volume 다중 광원 최적화 181ms → 16ms, Decal) · 플레이어 FSM · 조리 미니게임 · 카메라
@@ -75,7 +78,8 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 설계부터 구현까지 단독 진행
 
 #### 🌘 Eclipse
-- **링크** : [wooj22/Eclipse](https://github.com/wooj22/Eclipse)
+- **링크** : [wooj22/Eclipse](https://github.com/wooj22/Eclipse) · [▶ 시연 영상](https://www.youtube.com/watch?v=iwEdFb4ASW8)
+- **기간** : 2025.07 – 2025.08 (3주)
 - **장르** : 2D 사이드뷰 웨이브 디펜스 액션 플랫포머 · 팀 프로젝트
 - **기술** : C++ · Direct2D · FMOD · 자체 엔진
 - **담당** : 엔진 전담 (One-Way 플랫폼 Collision, CCD 터널링 방지, 런타임 오브젝트 생성 크래시 해결) · 혼 충돌 연쇄반응 · 보스 탄막 패턴 · 연출
@@ -89,28 +93,32 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 - **AI 분석 기여도** : 상 · 설계부터 구현까지 단독 진행
 
 #### 🎡 Midnight Carnival
-- **링크** : [wooj22/MidnightCarnival](https://github.com/wooj22/MidnightCarnival)
+- **링크** : [wooj22/MidnightCarnival](https://github.com/wooj22/MidnightCarnival) · [▶ 시연 영상](https://youtu.be/-9xk0LWP-AY)
+- **기간** : 2024.08 – 2024.12 (4개월)
 - **장르** : LiDAR · 다면 프로젝션 XR 테마파크 체험 콘텐츠 · 산학 협력 (SIGGRAPH Asia 2024 전시)
 - **기술** : Unity · C# · LiDAR · OSC · Spout · Resolume
 - **담당** : LiDAR 센서 실시간 인터랙션 · 다면 실시간 송출 · 전시장별 플랫폼 전환과 캘리브레이션 · 어트랙션 게임
 - **AI 분석 기여도** : 상 · 센서 입력부터 다면 송출까지 파이프라인을 맡아, 전시 현장 세팅과 운영까지 대응
 
 #### 🏋️ HT-Monster Hunter
-- **링크** : [wooj22/HT-MonsterHunter](https://github.com/wooj22/HT-MonsterHunter)
+- **링크** : [wooj22/HT-MonsterHunter](https://github.com/wooj22/HT-MonsterHunter) · [▶ 시연 영상](https://www.youtube.com/watch?v=ZjgQ0i_CR4k)
+- **기간** : 2024.03 – 2024.06 (4개월)
 - **장르** : 모션 인식 AR 홈트레이닝 게임 · 졸업 프로젝트 (KGDcon 2024 전시)
 - **기술** : Unity · C# · MediaPipe · Python
 - **담당** : MediaPipe 포즈 데이터 Unity 연동 · 관절 각도 기반 동작 판정 · 운동 루틴과 몬스터 전투
 - **AI 분석 기여도** : 중 · 포즈 인식 연동과 동작 판정 로직을 중심으로 게임 콘텐츠 구현
 
 #### 🪞 MirrorFall
-- **링크** : [wooj22/MirrorFall](https://github.com/wooj22/MirrorFall)
+- **링크** : [wooj22/MirrorFall](https://github.com/wooj22/MirrorFall) · [▶ 시연 영상](https://www.youtube.com/watch?v=IHRpCRU-bZ8)
+- **기간** : 2025.05 (2주)
 - **장르** : 2.5D 쿼터뷰 심리 호러 퍼즐 · 팀 프로젝트
 - **기술** : Unity · C#
 - **담당** : 플레이어 FSM · 거울 조각 퍼즐 · FSM Step 튜토리얼 · 2.5D Y-Sort 정렬 · 인벤토리 / 아이템
 - **AI 분석 기여도** : 상 · 플레이어 · 튜토리얼 · 게임 흐름 등 핵심 플레이 루프를 주로 담당
 
 #### 👻 TRUTH TRAIL : exorcism of deception
-- **링크** : [TRUTH-TRAIL](https://github.com/TRUTH-TRAIL) · [Steam](https://store.steampowered.com/app/3001150/TRUTH_TRAIL__exorcism_of_deception/)
+- **링크** : [TRUTH-TRAIL](https://github.com/TRUTH-TRAIL) · [Steam](https://store.steampowered.com/app/3001150/TRUTH_TRAIL__exorcism_of_deception/) · [▶ 시연 영상](https://www.youtube.com/watch?v=DveVU-eZcPw)
+- **기간** : 2023.05 – 2024.12 (1년 6개월)
 - **장르** : 공포 · 팀 프로젝트 (Steam 무료 출시)
 - **기술** : Unity · C#
 - **담당** : 기획 · PM 전담 · 후반부 개발 지원
