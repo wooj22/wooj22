@@ -57,7 +57,7 @@ Unreal Engine 5로 소울라이크 전투 · UI · 연출 · CI/CD를 담당했�
 #### 🧸 Nightmare Teddy
 - **링크** : [wooj22/AI_Unity_InnovationGameJam_2026](https://github.com/wooj22/AI_Unity_InnovationGameJam_2026) · [▶ 시연 영상](https://youtu.be/J255dxkrLfM)
 - **기간** : 2026.12.02 – 2026.12.04 (3일)
-- **장르** : 아이소메트릭 픽셀 아트 건슈팅 · AI 게임잼 팀 프로젝트 (개발 1 · 아트 1)
+- **장르** : 쁘띠고어 건슈팅 핵앤슬래시 · AI 게임잼 팀 프로젝트 (개발 1 · 아트 1)
 - **기술** : Unity 6 · C# · URP 2D · Claude Code · Codex · ElevenLabs · Notion MCP · Unity MCP
 - **담당** : AI 디렉터 (코드 · 리소스 직접 제작 없이 AI로 개발) · AI 에이전트 하네스 운영 · 무기 4종 건슈팅 · 증강 · 보스 시스템 · 8방향 스프라이트 애니메이션 · 연출 / 그래픽 개선 · 사운드 · 동일 시드 자동 전투 밸런싱
 - **AI 분석 기여도** : 상 · AI 디렉팅으로 기획 · 개발 · 연출 · 사운드를 전담하고, 자동 플레이 봇으로 시연 영상까지 제작
